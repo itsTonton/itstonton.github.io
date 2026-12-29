@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio de Tonton</title>
+<meta name="claude:search" content="Portfolio de tenues et playermodels 3D pour Garry's Mod, façon Behance. On parcourt une galerie de rendus Blender sur fonds de couleur, on filtre par type, et on ouvre chaque création pour la faire tourner à 360 degrés, voir un détail et ses variantes de couleur.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Outfit:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--ocre:#edae3a;--ink:#22140f;--vin:#5b1f2b;--papier:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--papier);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--vin);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:var(--ocre);overflow:hidden}
+.hero img{width:100%;height:clamp(560px,62.5vw,900px);object-fit:cover;object-position:50% 100%}
+.hero .w{position:absolute;inset:0 0 auto;padding-top:22px;width:100%}
+.hero nav{display:flex;gap:22px;justify-content:flex-end;font-weight:500}
+.hero nav a{padding:10px 0;text-underline-offset:5px;text-decoration-thickness:2px}
+.hero h1{font-size:clamp(34px,5vw,52px);margin-top:clamp(4px,1vw,14px)}
+.hero p{max-width:34ch;margin-top:12px;font-size:18px}
+@media(max-width:600px){.hero img{height:620px}}
+</style>
+<header class="hero">
+  <img src="img/hero.webp" alt="Huit tenues 3D présentées côte à côte sur des mannequins, devant un fond ocre">
+  <div class="w">
+    <nav aria-label="Navigation"><a href="#tenues">Créations</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></nav>
+    <h1>Tonton</h1>
+    <p>Tenues et playermodels 3D pour serveurs Garry's Mod.</p>
+  </div>
+</header>
+
+<style>
+#tenues{padding-block:clamp(40px,6vw,80px)}
+.tete{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between;margin-bottom:28px}
+.tete h2{font-size:clamp(32px,4vw,46px)}
+.filtres{display:flex;flex-wrap:wrap;gap:8px}
+.filtres button{min-height:44px;padding:0 18px;border:2px solid var(--ink);background:none;border-radius:99px;font-weight:500}
+.filtres button[aria-pressed=true]{background:var(--ink);color:#fff}
+#grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;grid-auto-flow:dense}
+.carte{position:relative;border:0;padding:0;background:var(--c);overflow:hidden;text-align:start;aspect-ratio:3/4;display:block;width:100%}
+.carte.g{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.carte img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.carte:hover img{transform:scale(1.04)}
+@media(max-width:900px){#grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.carte.g{aspect-ratio:3/4}}
+</style>
+<main>
+<section id="tenues"><div class="w">
+  <div class="tete"><h2>Créations</h2><div class="filtres" id="filtres" role="group" aria-label="Filtrer les créations"></div></div>
+  <div id="grille"></div>
+</div></section>
+
+<style>
+#methode{background:var(--vin);color:#fff;padding-block:clamp(40px,6vw,84px)}
+#methode h2{font-size:clamp(32px,4vw,46px);margin-bottom:32px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.duo img{width:100%}
+dl{margin:0;display:grid;gap:22px}dt{font-weight:600;font-size:21px}dd{margin:4px 0 0;max-width:52ch}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="methode"><div class="w">
+  <h2>De Blender au serveur</h2>
+  <div class="duo">
+    <img src="img/taverne-detail.webp" alt="Détail du tablier de la tenue de taverne" loading="lazy">
+    <dl>
+      <div><dt>Textures</dt><dd>Texture paint, masques UV et recoloration précise dans Blender et Photoshop, avec plusieurs variantes sur un même modèle.</dd></div>
+      <div><dt>Rig et weight paint</dt><dd>Squelette ValveBiped, poids limités à trois influences par sommet pour le moteur Source.</dd></div>
+      <div><dt>Intégration Garry's Mod</dt><dd>Export VTF et VMT, compilation du modèle, ragdoll et publication sur le Workshop.</dd></div>
+    </dl>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--ocre);padding-block:clamp(40px,6vw,80px)}
+footer h2{font-size:clamp(32px,4vw,46px)}
+footer p{margin-top:12px;max-width:56ch}
+.dc{font-size:22px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.dc button{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-size:16px;font-weight:500}
+footer small{display:block;margin-top:36px;font-size:14px}
+</style>
+<footer id="contact"><div class="w">
+  <h2>Contact</h2>
+  <p class="dc">Discord : <strong>itstonton</strong> <button id="copie">Copier</button></p>
+  <p>Certaines tenues partent de modèles existants, que j'ai ensuite modifiés et retravaillés.</p>
+  <small>Rendus réalisés sous Blender. Garry's Mod et les univers cités appartiennent à leurs ayants droit ; créations de fan non officielles.</small>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;width:min(1120px,100vw);max-width:none;max-height:100dvh;margin:auto;background:#fff;color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(34,20,15,.8)}
+.fiche{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.vue{background:var(--c);position:relative}
+.vue>img{width:100%;aspect-ratio:3/4;object-fit:cover}
+#tour{aspect-ratio:3/4;width:100%;background-size:1200% 100%;cursor:grab;touch-action:pan-y}
+.info{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:20px}
+.info .ong{padding-right:52px}
+.info>img{width:100%;background:var(--c)}
+.ong,.var{display:flex;flex-wrap:wrap;gap:8px}
+.ong button,.fl button{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;border-radius:99px;font-weight:500}
+.ong button[aria-pressed=true]{background:var(--ink);color:#fff}
+.var button{border:3px solid transparent;padding:0;background:none;width:68px}
+.var button[aria-pressed=true]{border-color:var(--vin)}
+.var img{width:100%;aspect-ratio:3/4;object-fit:cover}
+#angle{width:100%;height:44px;accent-color:var(--vin);margin:0}
+.fl{display:flex;justify-content:space-between;margin-top:auto}
+#fermer{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,calc(50vw - 548px));z-index:2;width:46px;height:46px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:24px;line-height:1}
+[hidden]{display:none!important}
+@media(max-width:700px){.fiche{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="dlg" aria-label="Création">
+  <button id="fermer" aria-label="Fermer">×</button>
+  <div class="fiche">
+    <div class="vue"><img id="photo" alt=""><div id="tour" role="img" hidden></div></div>
+    <div class="info">
+      
+      <div class="ong"><button id="bphoto">Rendu</button><button id="btour">Tourner à 360°</button></div>
+      <label id="lab" hidden>Glisse sur l'image ou utilise le curseur<input id="angle" type="range" min="0" max="11" value="0"></label>
+      <div class="var" id="vars"></div>
+      <img id="detail" alt="" loading="lazy">
+      <div class="fl"><button id="prec">Précédente</button><button id="suiv">Suivante</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+// Pour ajouter une création : une ligne ici + ses images dans img/
+// id, type, couleur de fond, texte pour lecteurs d'écran (pas affiché), grande carte ?, variantes [fichier, nom]
+const T=[
+['kurokaze','Tenue','#d9a441','Drapé bordeaux sur une maille sombre, ceinture tressée et sarouel noir.',1],
+['boutique01','Tenue','#e4572e','Veste blanche déchirée sur kimono bleu canard, grosse corde à la taille et bras bandé.'],
+['kage','Tenue','#5b86a8','Long manteau blanc bordé de flammes rouges, porté sur un gilet vert.'],
+['nazuma','Tenue','#e9c46a','Kimono long et épaulière d’armure, décliné en cinq couleurs élémentaires.',0,[['nazuma','Suiton'],['nazuma--m_nazuma_chef_katon','Katon'],['nazuma--m_nazuma_chef_futon','Futon'],['nazuma--m_nazuma_chef_doton','Doton'],['nazuma--m_nazuma_chef_raiton','Raiton']]],
+['taverne','Tenue','#6fa08b','Veste croisée, tablier brodé d’un bol fumant et pantalon rayé.',0,[['taverne','Version 1'],['taverne--body2','Version 2']]],
+['xiao','Accessoire','#4f8a83','Masque à cornes noir et or, avec des crocs blancs.',1],
+['sonizu','Tenue','#e88d67','Tunique à une manche et hakama, tatouage solaire sur le torse.'],
+['police-h','Tenue','#d1495b','Gilet noir, brassard et jupe à motifs rouges.'],
+['police-f','Tenue','#d1495b','La version féminine de l’uniforme de police.'],
+['amn','Tenue','#b9a5d6','Armure à plaques lacées sur une tenue noire, six coloris.',0,[['amn','Violet'],['amn--man_amn_perso_rouge','Rouge'],['amn--man_amn_perso_bleu','Bleu'],['amn--man_amn_perso_vert','Vert'],['amn--man_amn_perso_gris','Gris'],['amn--man_amn_perso_suna','Suna']]],
+['funato','Tenue','#8db3b8','Long manteau rouge sans manches, bords effilochés.'],
+['koda','Tenue','#c8553d','Plastron kaki à plaques, épaulières et bandages aux chevilles.'],
+['taku','Tenue','#8fa6e0','Tenue noire croisée, liserés bleu nuit.'],
+['chunin-konoha','Tenue','#f0b67f','Combinaison verte, gilet ouvert et jambières orange.',1],
+['tkj-konoha','Tenue','#f0b67f','Gilet long vert et ceinture au bandeau de Konoha.'],
+['chunin-suna','Tenue','#e0a458','Gilet sable à poches, avant-bras bandés et poids aux chevilles.'],
+['tkj-suna','Tenue','#e0a458','Gilet long couleur sable et poids aux chevilles.'],
+['taijutsu-suna','Tenue','#d98f5c','Tunique sombre à col haut, serrée par une corde nouée.'],
+['kitsune','Accessoire','#b23a48','Masque craquelé, en blanc et en noir.',1,[['kitsune','Blanc'],['kitsune--kitsune_mask_tonton_black','Noir']]],
+['charo','Tenue','#b7a58c','Tissu déchiré, chaînes brisées aux chevilles et griffures.'],
+['taijutsu','Tenue','#d8b58a','Torse nu, bras bandés et pagne déchiré.'],
+['academie','Tenue','#f2a7a0','Haut vert à col marin, short et bandages.'],
+['pyjama','Tenue','#f4d58d','Chemise à brandebourgs et short assortis.'],
+['lames','Accessoire','#a8443a','Paire d’épées au manche bandé.']
+];
+const $=i=>document.getElementById(i),dlg=$('dlg');
+let filtre='Tout',liste=T,cur=0;
+$('filtres').innerHTML=['Tout','Tenue','Accessoire'].map(f=>`<button data-f="${f}">${f==='Tout'?'Tout':f+'s'}</button>`).join('');
+const dessine=()=>{
+  liste=T.filter(t=>filtre==='Tout'||t[1]===filtre);
+  for(const b of $('filtres').children)b.setAttribute('aria-pressed',b.dataset.f===filtre);
+  $('grille').innerHTML=liste.map((t,i)=>`<button class="carte${t[4]&&filtre==='Tout'?' g':''}" style="--c:${t[2]}" data-i="${i}"><img src="img/${t[0]}.webp" alt="${t[3]}" ${i>3?'loading="lazy"':''}></button>`).join('');
+};
+const angle=n=>{n=(n%12+12)%12;$('angle').value=n;$('tour').style.backgroundPosition=n/11*100+'% 0'};
+const mode=t=>{$('photo').hidden=t;$('tour').hidden=!t;$('lab').hidden=!t;$('bphoto').setAttribute('aria-pressed',!t);$('btour').setAttribute('aria-pressed',t)};
+const ouvre=i=>{
+  cur=(i+liste.length)%liste.length;const [id,type,c,d,,v]=liste[cur];
+  dlg.style.setProperty('--c',c);
+  $('photo').src=`img/${id}.webp`;$('photo').alt=d;
+  $('tour').style.backgroundImage=`url(img/${id}-360.webp)`;$('tour').setAttribute('aria-label','Vue à 360 degrés : '+d);
+  $('detail').hidden=type==='Accessoire';if(type!=='Accessoire'){$('detail').src=`img/${id}-detail.webp`;$('detail').alt='Vue de près : '+d}
+  $('vars').hidden=!v;$('vars').innerHTML=(v||[]).map((x,n)=>`<button data-v="${x[0]}" aria-pressed="${!n}" aria-label="${x[1]}" title="${x[1]}"><img src="img/${x[0]}.webp" alt=""></button>`).join('');
+  angle(0);mode(false);if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+};
+$('filtres').onclick=e=>{const b=e.target.closest('button');if(b){filtre=b.dataset.f;dessine()}};
+$('grille').onclick=e=>{const b=e.target.closest('button');if(b)ouvre(+b.dataset.i)};
+$('vars').onclick=e=>{const b=e.target.closest('button');if(!b)return;mode(false);$('photo').src=`img/${b.dataset.v}.webp`;for(const x of $('vars').children)x.setAttribute('aria-pressed',x===b)};
+$('bphoto').onclick=()=>mode(false);$('btour').onclick=()=>mode(true);
+$('angle').oninput=e=>angle(+e.target.value);
+let x0=null,a0=0;
+$('tour').onpointerdown=e=>{x0=e.clientX;a0=+$('angle').value;$('tour').setPointerCapture(e.pointerId)};
+$('tour').onpointermove=e=>{if(x0!==null)angle(a0+Math.round((e.clientX-x0)/28))};
+$('tour').onpointerup=$('tour').onpointercancel=()=>x0=null;
+$('prec').onclick=()=>ouvre(cur-1);$('suiv').onclick=()=>ouvre(cur+1);
+$('fermer').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.onkeydown=e=>{if(e.target.type==='range')return;if(e.key==='ArrowLeft')ouvre(cur-1);if(e.key==='ArrowRight')ouvre(cur+1)};
+$('copie').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText('itstonton')}catch{ok=false}$('copie').textContent=ok?'Copié':'Sélectionne le pseudo pour le copier';setTimeout(()=>$('copie').textContent='Copier',2000)};
+dessine();
+}
+</script>
+</body>
+</html>
